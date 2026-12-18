@@ -1,5 +1,0 @@
-data/
-outputs/
-*.parquet
-*.joblib
-*.ubj
