@@ -15,4 +15,4 @@ This study introduces a multidimensional PR complexity score and evaluates its r
 
 ## Data availability
 
-The original dataset is not included. See the [reproduction instructions](paper1/README.md) for data requirements and setup.
+The dataset is not currently available. We will release the dataset upon acceptance, subject to applicable data-sharing approvals. See the [reproduction instructions](paper1/README.md) for data requirements and setup.
