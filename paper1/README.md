@@ -31,6 +31,6 @@ python -m pip install jupyterlab pandas numpy matplotlib seaborn scipy scikit-le
 python -m jupyterlab
 ```
 
-The original dataset is not included. Notebook 1 requires internal GitHub data access. If you already have the required PR data, start with notebook 2. Check the input and output paths in each notebook before running it.
+The dataset is not currently available. We will release the dataset upon acceptance, subject to applicable data-sharing approvals. Notebook 1 requires internal GitHub data access. If you already have the required PR data, start with notebook 2. Check the input and output paths in each notebook before running it.
 
 [Back to repository overview](../README.md)
