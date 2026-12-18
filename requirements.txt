@@ -32,10 +32,7 @@ joblib==1.5.3
 jupyter_client==8.9.1
 jupyter_core==5.9.1
 kiwisolver==1.5.0
-<<<<<<< HEAD
 langdetect==1.0.9
-=======
->>>>>>> 56f4004fd19cee23410da11214e17ae177e269d8
 linearmodels==7.0
 llvmlite==0.47.0
 lz4==4.4.5
