@@ -1,5 +1,11 @@
 # Paper 2: Copilot Access and PR Merge Time
 
+This study compares pull request characteristics by Copilot access and evaluates machine learning models for predicting merge time. Copilot access does not confirm actual tool use.
+
+[Manuscript](https://github.com/syd-kiwi/An-Empirical-Study-of-the-Pull-Based-Software-Development-Model/tree/main/paper)
+
+The original dataset is not included in this repository.
+
 ## RQ1. Compare PRs by Copilot access
 
 Start with [the notebook](PR_Merge_Time_RQ1_RQ2.ipynb). From the repository root:
@@ -44,3 +50,5 @@ The script reads the CSV directly and trains CatBoost with and without final rev
 Upload `paper2/outputs/catboost01/summary.md` to share the results. The folder also contains metrics, confusion matrices, validation trials, and saved models. Use a new output path for each run.
 
 See the [research plan](RESEARCH_PLAN.md) for additional experiments and [the archived runs](https://github.com/syd-kiwi/pr-complexity-code/tree/archive/paper2-classifier-results/paper2) for earlier classifier outputs.
+
+[Back to repository overview](../README.md)
