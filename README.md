@@ -1,45 +1,44 @@
 # PR Complexity Research
 
-This repository contains code for two studies:
+## Paper 1: What Makes a Pull Request Complex? A Multidimensional Complexity Score for Modern Code Review
 
-| Folder | Purpose |
+**Status: Submitted to EASE 2027**
+
+31st International Conference on Evaluation and Assessment in Software Engineering (EASE), Hanoi, Vietnam.
+
+[Manuscript](https://github.com/syd-kiwi/pr-complexity-paper/tree/main/paper) | [Code and notebooks](paper1/)
+
+This study presents a multidimensional framework for measuring pull request (PR) complexity. It considers changes to code and configuration, file breadth, work categories, and review activity. The study distinguishes complexity before and after review and evaluates its relationship with merge time.
+
+### Reproduce the analysis
+
+The notebooks are organized in the order of the analysis:
+
+| Step | Notebook |
 | --- | --- |
-| [paper1/](paper1/) | Calculate PR complexity and study its relationship with merge time |
-| [paper2/](paper2/README.md) | Compare PRs by Copilot access and test merge time prediction models |
+| 1 | [Build the dataset](paper1/notebooks/1.build_customer_dataset.ipynb) |
+| 2 | [Clean the dataset](paper1/notebooks/2.clean_dataset.ipynb) |
+| 3 | [Categorize PRs using keywords](paper1/notebooks/3.categorize_prs_keywords.ipynb) |
+| 4 | [Calculate PR complexity scores](paper1/notebooks/4.calculate_pr_complexity_score.ipynb) |
+| 5 | [Run component ablation analysis](paper1/notebooks/5.component_ablation_analysis.ipynb) |
 
-## Paper 1: PR complexity
+For larger datasets, see the [scripts](paper1/scripts/). Exploratory notebooks are located in [additional analysis](paper1/additional_analysis/).
 
-Open the notebooks in [paper1/notebooks/](paper1/notebooks/) and follow this order:
+### Getting started
 
-1. Build the dataset.
-2. Clean the data.
-3. Assign keyword categories.
-4. Calculate complexity scores.
-5. Compare score components.
-
-Already have PR data? Start with notebook 2. Notebook 1 requires internal GitHub data access.
-
-Install the main notebook packages and open Jupyter:
+From the repository root, install the main notebook dependencies and start Jupyter:
 
 ```bash
 python -m pip install jupyterlab pandas numpy matplotlib seaborn scipy scikit-learn joblib tqdm langdetect wordcloud
-jupyter lab
+python -m jupyterlab
 ```
 
-Check input and output paths before running. The root `requirements.txt` currently has a merge conflict, so use the command above for the main notebook packages.
+The original dataset is not included. Notebook 1 requires internal GitHub data access. If you already have the required PR data, start with notebook 2. Check the input and output paths in each notebook before running it.
 
-## Paper 2: Copilot and merge time
+## Paper 2: Copilot Access and PR Merge Time
 
-The study asks:
+Separate research on differences in PR characteristics by Copilot access and machine learning models for merge time prediction.
 
-1. How do PR characteristics and merge time differ by Copilot access?
-2. Can machine learning predict merge time using limited features?
+See the [Paper 2 documentation](paper2/README.md) for its code and instructions. Copilot access does not confirm actual tool use.
 
-Follow the [Paper 2 instructions](paper2/README.md).
-
-## Manuscripts
-
-- [PR complexity paper](https://github.com/syd-kiwi/pr-complexity-paper/tree/main/paper)
-- [Copilot and merge time paper](https://github.com/syd-kiwi/An-Empirical-Study-of-the-Pull-Based-Software-Development-Model/tree/main/paper)
-
-Data is not included. Copilot access does not confirm tool use.
+[Paper 2 manuscript](https://github.com/syd-kiwi/An-Empirical-Study-of-the-Pull-Based-Software-Development-Model/tree/main/paper)
